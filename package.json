@@ -1,0 +1,8 @@
+{
+  "name": "aerovex-dashboard",
+  "version": "1.0.0",
+  "description": "Aerovex business dashboard with file upload",
+  "dependencies": {
+    "@netlify/blobs": "^7.0.0"
+  }
+}
